@@ -17,7 +17,7 @@ class MyApp extends StatelessWidget {
     final ItemController themeController = Get.find();
 
     return Obx(() => GetMaterialApp(
-      title: 'Advanced Item Manager',
+      title: 'Item Manager',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.lightTheme,
       darkTheme: AppTheme.darkTheme,
